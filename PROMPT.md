@@ -14,4 +14,6 @@ Conta e perfis (skill 20): faz interface de login e cadastro bonita e sem slop. 
 
 Dicas de trabalho: usa multiagentes, cada um fazendo uma coisa (interface, animação, 3D, dados, performance), com um agente revisando o trabalho dos outros e tribunal antes de entregar (skill 18). Interface bonita sem slop: referência real primeiro, direção nomeada antes de codar, identidade própria do Kargal (skills 15 e 19).
 
+Interface é o principal: usa também as skills 21 a 26 (design system com tokens fechados, app com IA bonito, fluidez e gestos, auditoria anti-slop tela a tela, tela de treino que funciona, tipografia e cor). Audita cada tela pronta com a skill 24 antes de entregar.
+
 Antes de dizer pronto, passa o checklist de prova de cada skill usada e testa no celular de verdade.

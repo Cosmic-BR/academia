@@ -39,3 +39,12 @@ Base (sempre):
 18. `skills/18-multiagentes` — cada agente uma tarefa, um revisando o outro, tribunal
 19. `skills/19-interface-bonita` — referência primeiro, direção nomeada, identidade própria
 20. `skills/20-conta-e-perfis` — conta/login, perfil personalizado, vários perfis, não perde nada
+
+Interface (pesquisa GitHub/X/web, 2027-01-01 — princípio observado, sem copiar tela/texto):
+
+21. `skills/21-design-system-kargal` — tokens nomeados em conjunto fechado, componentes base, consistência
+22. `skills/22-interface-de-app-com-ia` — como app feito com IA fica bonito: direção antes do código, hierarquia por diferença
+23. `skills/23-fluidez-e-gestos` — gesto acompanha o dedo, spring com valores, interrupção, vibração com significado
+24. `skills/24-auditoria-anti-slop` — auditoria tela a tela no screenshot real, nota com gate, reparo
+25. `skills/25-tela-de-treino-que-funciona` — registro em 1–2 toques, número anterior do lado, timer automático, progresso
+26. `skills/26-tipografia-e-cor` — escala fechada, número-herói de carga/rep, dark de verdade, contraste medido
