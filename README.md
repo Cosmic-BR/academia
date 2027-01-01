@@ -48,3 +48,17 @@ Interface (pesquisa GitHub/X/web, 2027-01-01 — princípio observado, sem copia
 24. `skills/24-auditoria-anti-slop` — auditoria tela a tela no screenshot real, nota com gate, reparo
 25. `skills/25-tela-de-treino-que-funciona` — registro em 1–2 toques, número anterior do lado, timer automático, progresso
 26. `skills/26-tipografia-e-cor` — escala fechada, número-herói de carga/rep, dark de verdade, contraste medido
+
+Vídeos de skills (TikTok, 2027-01-01 — original grátis conferida/baixada, skill aprendida própria, crédito na fonte de cada uma; repetida ignorada):
+
+27. `skills/27-unslop-9-passos` — caçar cara de IA, direção aprovada, refazer tela em 9 passos (unslop)
+28. `skills/28-impeccable-e-taste` — vocabulário de design preciso + referência boa (Impeccable, Taste Skill)
+29. `skills/29-doc-atual-e-mapa-do-projeto` — doc atual de biblioteca + mapa do projeto, economia de token (Context7, Graphify)
+30. `skills/30-codigo-simples-ponytail` — menor solução que resolve, apagar mais que adicionar (Ponytail)
+31. `skills/31-metodo-engenheiro` — questionar plano, teste antes, revisar o próprio código (Matt Pocock)
+32. `skills/32-desenhar-construir-printar` — mockup aprovado → construir → print real → corrigir (Playwright grátis; Figma só se já tiver)
+33. `skills/33-regras-apple-auditoria` — auditar tela com régua numérica, premium = regra cumprida
+34. `skills/34-estilos-de-botao` — 8 estilos de botão 2026, quando usar/não usar no treino
+35. `skills/35-pedido-perfeito-e-token` — entrevistar até o pedido ficar perfeito, resposta curta, achar a skill certa
+36. `skills/36-ui-pro-max-e-minimalista` — contrato de tela com estados, catálogo antes de codar, minimalismo opcional
+37. `skills/37-logo-e-kit-de-marca` — logo comparada com referência real, kit completo da marca

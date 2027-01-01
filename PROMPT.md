@@ -16,4 +16,6 @@ Dicas de trabalho: usa multiagentes, cada um fazendo uma coisa (interface, anima
 
 Interface é o principal: usa também as skills 21 a 26 (design system com tokens fechados, app com IA bonito, fluidez e gestos, auditoria anti-slop tela a tela, tela de treino que funciona, tipografia e cor). Audita cada tela pronta com a skill 24 antes de entregar.
 
+Usa também as skills 27 a 37 dos vídeos: unslop em 9 passos com direção aprovada antes de redesenhar, Impeccable/Taste, doc atual e mapa do projeto pra não gastar token, código simples, método engenheiro (questionar plano, teste antes, revisar o próprio código), desenhar-construir-printar com print real, auditoria com régua numérica, estilos de botão, pedido perfeito, contrato de tela e logo/kit de marca quando for mexer em identidade.
+
 Antes de dizer pronto, passa o checklist de prova de cada skill usada e testa no celular de verdade.
