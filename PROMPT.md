@@ -18,4 +18,6 @@ Interface é o principal: usa também as skills 21 a 26 (design system com token
 
 Usa também as skills 27 a 37 dos vídeos: unslop em 9 passos com direção aprovada antes de redesenhar, Impeccable/Taste, doc atual e mapa do projeto pra não gastar token, código simples, método engenheiro (questionar plano, teste antes, revisar o próprio código), desenhar-construir-printar com print real, auditoria com régua numérica, estilos de botão, pedido perfeito, contrato de tela e logo/kit de marca quando for mexer em identidade.
 
+Segurança é regra fixa (skill 38): antes de publicar ou entregar qualquer parte com conta, perfil, sincronização, importação de backup, upload ou IA, passa os 11 itens provando um por um — autenticação no servidor, token que expira, rate limit no login, senha com hash, ninguém vendo dado de outro, nenhuma chave no front nem no GitHub, input validado, upload com limite de tamanho/tipo, erro genérico pro usuário, teto de gasto em IA e backup restaurado de verdade. Item que não se aplica, declara o motivo; item que depende de conta/chave minha, deixa pronto e pendente, sem criar nada.
+
 Antes de dizer pronto, passa o checklist de prova de cada skill usada e testa no celular de verdade.

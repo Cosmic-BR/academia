@@ -62,3 +62,7 @@ Vídeos de skills (TikTok, 2027-01-01 — original grátis conferida/baixada, sk
 35. `skills/35-pedido-perfeito-e-token` — entrevistar até o pedido ficar perfeito, resposta curta, achar a skill certa
 36. `skills/36-ui-pro-max-e-minimalista` — contrato de tela com estados, catálogo antes de codar, minimalismo opcional
 37. `skills/37-logo-e-kit-de-marca` — logo comparada com referência real, kit completo da marca
+
+Segurança (regra do dono, 2027-01-01 — vale pra todo site e aplicativo dele):
+
+38. `skills/38-seguranca-basica` — checklist de 11 itens provada item a item: autenticação, token que expira, rate limit, senha com hash, isolamento, chave fora do front/GitHub, input validado, upload com limite, erro genérico, teto de gasto em IA e backup restaurado
