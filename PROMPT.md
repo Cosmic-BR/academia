@@ -21,3 +21,5 @@ Usa também as skills 27 a 37 dos vídeos: unslop em 9 passos com direção apro
 Segurança é regra fixa (skill 38): antes de publicar ou entregar qualquer parte com conta, perfil, sincronização, importação de backup, upload ou IA, passa os 11 itens provando um por um — autenticação no servidor, token que expira, rate limit no login, senha com hash, ninguém vendo dado de outro, nenhuma chave no front nem no GitHub, input validado, upload com limite de tamanho/tipo, erro genérico pro usuário, teto de gasto em IA e backup restaurado de verdade. Item que não se aplica, declara o motivo; item que depende de conta/chave minha, deixa pronto e pendente, sem criar nada.
 
 Antes de dizer pronto, passa o checklist de prova de cada skill usada e testa no celular de verdade.
+
+Primeira vez ensina (skill 39): nada de cair na tela pronta sem caminho. Interface inteira sem corte no celular real, screenshot liberado, abertura curta e pulável sem cadastro forçado, primeiro treino pronto de recompensa, tour de gestos no 3D, 1 dica por tela no primeiro treino, permissão só no primeiro descanso e estado vazio sempre com botão que resolve. Prova com pessoa nova usando sem ajuda.

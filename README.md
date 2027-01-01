@@ -66,3 +66,4 @@ Vídeos de skills (TikTok, 2027-01-01 — original grátis conferida/baixada, sk
 Segurança (regra do dono, 2027-01-01 — vale pra todo site e aplicativo dele):
 
 38. `skills/38-seguranca-basica` — checklist de 11 itens provada item a item: autenticação, token que expira, rate limit, senha com hash, isolamento, chave fora do front/GitHub, input validado, upload com limite, erro genérico, teto de gasto em IA e backup restaurado
+39. `skills/39-primeira-vez-que-ensina` — primeira abertura que ensina fazendo: tela inteira sem corte, print liberado, guia curto pulável, primeiro treino pronto e estados vazios que ensinam
