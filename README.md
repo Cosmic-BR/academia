@@ -1,0 +1,41 @@
+# Academia — skills do Kargal (app de academia)
+
+Pasta de skills pro Kargal, app/web de academia (684 exercícios 3D, celular primeiro, uso com uma mão dentro da academia). Feita pra IA que constrói o app (Codex) usar antes de codar qualquer tela.
+
+## Prompt
+
+`PROMPT.md` — texto pronto pra colar pro Codex mandar usar as skills.
+
+## Como usar (Codex)
+
+1. Antes de mexer em qualquer tela, leia `skills/11-interface-fluida-academia/SKILL.md` e `skills/12-uso-real-na-academia/SKILL.md`. São obrigatórias sempre.
+2. Pra cada animação/componente, abra a skill correspondente abaixo e siga os números dela. Fora do que a skill manda, não anima.
+3. Antes de dizer "pronto", passe o checklist de prova da skill usada + teste no celular real.
+
+## Skills
+
+Animações (transformadas da explicação do vídeo do TikTok @hallyson.ia, "10 animações que a IA só faz se você pedir" — o vídeo não cita repositório nem skill pronta; cada skill aqui é instrução própria, adaptada pra academia):
+
+1. `skills/01-botao-elastico` — toggle que estica e encaixa
+2. `skills/02-segurar-pra-confirmar` — segurar pra apagar/descartar, soltou volta tudo
+3. `skills/03-botao-ima` — botão que vai até o mouse (só desktop)
+4. `skills/04-aba-deslizante` — aba/segmented com pill deslizando
+5. `skills/05-carregar-e-revelar` — skeleton com brilho e revelação sem salto
+6. `skills/06-botao-vira-progresso` — botão vira barra de progresso e volta
+7. `skills/07-menu-que-nasce-do-botao` — menu cresce de onde clicou
+8. `skills/08-busca-que-abre` — lupa desliza e vira o campo (biblioteca de 684)
+9. `skills/09-balao-com-peso` — balão do slider inclina com a velocidade
+10. `skills/10-coracao-liquido` — favoritar/concluir enchendo como copo
+
+Base (sempre):
+
+11. `skills/11-interface-fluida-academia` — contrato de fluidez, timings, anti-cara-de-IA
+12. `skills/12-uso-real-na-academia` — uma mão, botão grande, timer que vibra, offline
+13. `skills/13-engenharia-reversa-modelos-3d` — modelo 3D só por engenharia reversa, sem gastar token verificando licença
+14. `skills/14-cronometro-e-despertador` — cronômetro do treino + despertador de descanso/livre
+15. `skills/15-remover-slop` — tirar cara de IA da interface e das imagens
+16. `skills/16-icones-e-alvo-de-toque` — ícone próprio centrado, sem colisão, alvo grande
+17. `skills/17-performance-celular` — um canvas 3D só, sob demanda, offline, celular comum
+18. `skills/18-multiagentes` — cada agente uma tarefa, um revisando o outro, tribunal
+19. `skills/19-interface-bonita` — referência primeiro, direção nomeada, identidade própria
+20. `skills/20-conta-e-perfis` — conta/login, perfil personalizado, vários perfis, não perde nada
